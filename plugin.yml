@@ -1,0 +1,6 @@
+name: TelegramCommandHandler
+version: 1.0
+main: TelegramCommandHandler
+api-version: 1.21
+author: GrifMcPo
+description: Обработчик команд из Telegram с подменой отправителя на игрока
